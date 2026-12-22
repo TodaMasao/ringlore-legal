@@ -20,28 +20,68 @@
 
 <section id="ja">
 <h1>プライバシーポリシー — リングロア</h1>
-<p class="muted">最終更新日: 2026-07-25</p>
+<p class="muted">最終更新日: 2026-12-23（バージョン 1.1）</p>
 
 <h2>1. 基本方針</h2>
-<p>リングロア（以下「本アプリ」）は、開発者がアクセスできる形でのユーザー情報を一切収集しません。アカウント登録は不要で、独自サーバーも存在しません。広告・トラッキング・分析SDKは一切組み込まれていません。</p>
+<p>リングロア（以下「本アプリ」）はプロレスの雑学を4択クイズと解説で読むアプリです。アカウント登録もサインインもなく、氏名・メールアドレス・電話番号をお尋ねすることはありません。開発者のサーバもありません。</p>
+<p><strong>選んだコース・答え・間違いノート・自己ベストは端末の中だけに保存します。</strong>開発者にも、広告や分析のサービスにも送りません。問題と解説もアプリの中に入っているので、読むために通信することはありません。</p>
+<p>本アプリが通信するのは次のときだけです。</p>
+<ul>
+  <li><a href="#ja-iap">App Store での購入・購入の復元・価格の確認（Apple が処理します）</a></li>
+  <li><a href="#ja-ads">Google AdMob の広告の表示（「すべて解放」を購入していないときだけ）</a></li>
+  <li><a href="#ja-usage">利用状況の送信（「送る」を選んだときだけ）</a></li>
+</ul>
 
-<h2>2. 記録の保存先</h2>
-<p>回答履歴・間違いノート・設定は、アプリをインストールしたお使いの端末内にのみ保存されます。外部サーバーやクラウドには送信されず、開発者を含む第三者はアクセスできません。問題文と解説も端末内に同梱されており、出題のために通信することはありません。</p>
+<h2>2. 答えた記録</h2>
+<p>答えた問題と正誤・続きから始めるための位置・間違いノート・挑戦の自己ベスト・外観の設定は、端末の中だけに保存します。同期はしません。答えた記録は設定の「学習データをリセット」で消せます。アプリを削除すると残りの記録と設定も消えます。</p>
 
-<h2>3. 外部リンク</h2>
-<p>解説画面には出典へのリンクがあります。リンクをタップした場合に限り、標準ブラウザで外部サイトが開きます。リンク先のサイトにおける情報の取り扱いは、各サイトの方針に従います。</p>
+<h2 id="ja-usage">3. 利用状況の送信</h2>
+<p>利用状況を Google の分析サービス（Firebase Analytics）へ送るのは、はじめて開いたときの「利用状況を送りますか？」で「送る」を選ぶか、設定の「利用状況を送る」をオンにしたときだけです。それまでは Firebase を起動せず1件も送りません。バージョン 1.0 から遊んでいる方は、オンにしない限りオフのままです。送らなくても同じように遊べます。</p>
+<p><strong>送るもの</strong></p>
+<ul>
+  <li>はじめての起動を終えたか</li>
+  <li>レベルを初めて1つ終えたか（終えたことだけです。どのコースのどのレベルかは送りません）</li>
+  <li>「すべて解放」の画面をどこから開いたか</li>
+  <li>購入の結果（完了・取り消し・承認待ち・エラーのどれか）</li>
+  <li>「購入を復元」を押したか</li>
+  <li>起動した回数と使っていた時間</li>
+  <li>端末の機種・iOS とアプリのバージョン</li>
+  <li>言語・国や地域</li>
+  <li>このアプリ用に作られる番号</li>
+</ul>
+<p><strong>送らないもの</strong></p>
+<ul>
+  <li>選んだコースとレベル</li>
+  <li>答えと正解の数</li>
+  <li>間違いノートと挑戦の記録</li>
+</ul>
+<p>利用状況は使いにくいところを見つけて直すために使います。広告を出すことや、広告を出す相手を選ぶことには使いません。送り先は Google LLC です。Google は Firebase のデータ処理の条項に従って扱います。この条項はこのポリシーと同じ水準の保護を Google に求めるもので、この条項に基づいてだけ Firebase を使います。詳しくは <a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a>をご覧ください。</p>
 
-<h2>4. 通知</h2>
-<p>本アプリは通知を送信しません。</p>
+<h2 id="ja-ads">4. 広告</h2>
+<p>「すべて解放」を購入していないときは、コースの一覧・レベルの一覧・間違いノート（復習）・設定の画面の下に Google AdMob のバナー広告を出します。問題・解説・結果・挑戦の画面、購入の画面、はじめて開いたときの案内には出しません。</p>
+<p>広告を出すために Google は、端末の識別子・IP アドレスから推定したおおよその地域・広告の表示と操作の記録を集めて使うことがあります。詳しくは <a href="https://policies.google.com/technologies/ads">Google の広告のポリシー</a>をご覧ください。このポリシーと同じ水準の保護を Google に求める規約に基づいてだけ広告を出します。どのコースを遊んでいるかなど、クイズについての情報を Google に渡すことはありません。</p>
+<p>追跡の許可（App Tracking Transparency）は求めません。そのため広告識別子（IDFA）は使えないままです。「すべて解放」を購入すると広告は消えます。</p>
 
-<h2>5. App内課金</h2>
-<p>「すべて解放」（買い切り・非消費型）の購入処理は Apple の App Store を通じて行われ、開発者が支払い情報を取得することはありません。</p>
+<h2 id="ja-iap">5. 購入</h2>
+<p>「すべて解放」は買い切りの App 内課金で、Apple の App Store が処理します。開発者が支払い情報を見ることはありません。自動更新はありません。</p>
 
-<h2>6. データに関するご請求</h2>
-<p>本アプリは開発者がアクセスできる個人データを一切収集しないため、データの開示・訂正・削除等のご請求は発生しません。端末内の記録はアプリの削除により全て消去されます。</p>
+<h2>6. 外部リンク</h2>
+<p>解説の画面には出典へのリンクがあります。タップしたときだけブラウザで外部のサイトが開きます。リンク先での情報の扱いは、そのサイトの方針に従います。</p>
 
-<h2>7. お問い合わせ</h2>
-<p>本ポリシーに関するお問い合わせは<a href="https://github.com/TodaMasao/ringlore-legal/issues/new">GitHub Issues</a>へお願いします（GitHubアカウントが必要です）。</p>
+<h2>7. 通知</h2>
+<p>本アプリは通知を送りません。</p>
+
+<h2>8. 送信の止め方と保存期間</h2>
+<p>設定の「利用状況を送る」をオフにすると、それ以降は送りません。すでに送った1件ごとの記録は、Google Analytics のデータ保持期間が過ぎると消えます。個人を特定しない集計の数はレポートに残ります。開発者には送った記録がどなたのものか分からないので、個別に探して消すことはできません。消すことについてのご質問は下の窓口で受け付けます。</p>
+
+<h2>9. お子様の利用</h2>
+<p>本アプリはプロレスが好きな方に向けた一般のアプリで、子ども向けではありません。広告の内容はすべての年齢向けのものに限っています。</p>
+
+<h2>10. このポリシーの変更</h2>
+<p>このポリシーを変えるときはこのページを更新し、上の日付を書き換えます。</p>
+
+<h2>11. お問い合わせ</h2>
+<p>このポリシーについてのお問い合わせは <a href="https://github.com/TodaMasao/ringlore-legal/issues/new">GitHub Issues の窓口</a>へお願いします（GitHub アカウントが必要です）。書いた内容はどなたでも読めるので、個人の情報は書かないでください。</p>
 
 <p class="muted">本アプリは非公式のファンメイドであり、いかなる団体・選手とも関係がありません。団体名・大会名・タイトル名・選手名は、各権利者に帰属します。ロゴ・写真・肖像は一切使用していません。</p>
 </section>
@@ -50,28 +90,68 @@
 
 <section id="en">
 <h1>Privacy Policy — RingLore</h1>
-<p class="muted">Last updated: 2026-07-25</p>
+<p class="muted">Last updated: 2026-12-23 (version 1.1)</p>
 
 <h2>1. Overview</h2>
-<p>RingLore does not collect any user information accessible to the developer. No account is required and there is no server of our own. No advertising, tracking, or analytics SDKs are included.</p>
+<p>RingLore is a Japanese pro-wrestling trivia app with four-choice questions and explanations. There is no account and no sign-in, and the app never asks for your name, email address or phone number. We do not run a server.</p>
+<p><strong>The courses you choose, your answers, your review list and your best streak stay on your device.</strong> They are never sent to us, to the advertising service or to the analytics service. Questions and explanations ship inside the app, so reading them needs no connection.</p>
+<p>The app connects to the internet only for the following:</p>
+<ul>
+  <li><a href="#en-iap">Purchases, restoring purchases and price checks with the App Store (handled by Apple)</a></li>
+  <li><a href="#en-ads">Showing Google AdMob ads (only if you have not bought "Unlock everything")</a></li>
+  <li><a href="#en-usage">Usage data (only if you choose "Send")</a></li>
+</ul>
 
-<h2>2. Where your data lives</h2>
-<p>Your answer history, review list, and settings are stored only on your device. Nothing is transmitted to any server. Questions and explanations ship inside the app, so no network access is needed to play.</p>
+<h2>2. Your answers</h2>
+<p>The questions you answered and whether they were right, your place in each course, your review list, your best streak and your appearance settings are stored only on your device. They are not synced. You can delete your answers with "Reset learning data" in Settings. Deleting the app deletes the rest.</p>
 
-<h2>3. External links</h2>
-<p>Explanation screens link to the sources they cite. Only when you tap a link does your browser open that external site, which is governed by that site's own policy.</p>
+<h2 id="en-usage">3. Usage data</h2>
+<p>Usage data is sent to Google's analytics service (Firebase Analytics) only if you choose "Send" on the "Send usage data?" page at first launch, or turn it on in Settings. Until then Firebase is not started and nothing is sent. If you played before version 1.1, this is off unless you turn it on. The app plays the same either way.</p>
+<p><strong>What is sent</strong></p>
+<ul>
+  <li>Whether you finished the first launch</li>
+  <li>Whether you finished your first level (only that it happened, not which course or level)</li>
+  <li>Where you opened the "Unlock everything" page from</li>
+  <li>Purchase results (completed, cancelled, waiting for approval or error)</li>
+  <li>Whether you tapped "Restore purchase"</li>
+  <li>Number of launches and time in the app</li>
+  <li>Device model, iOS version and app version</li>
+  <li>Language and country or region</li>
+  <li>An identifier created for this app</li>
+</ul>
+<p><strong>What is never sent</strong></p>
+<ul>
+  <li>The courses and levels you choose</li>
+  <li>Your answers and scores</li>
+  <li>Your review list and challenge results</li>
+</ul>
+<p>We use usage data to find and fix what is hard to use. We do not use it to show ads or to choose who sees ads. It is sent to Google LLC, which handles it under the Firebase data processing terms. Those terms require Google to protect the data at the same level as this policy, and we use Firebase only under them. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
-<h2>4. Notifications</h2>
+<h2 id="en-ads">4. Ads</h2>
+<p>If you have not bought "Unlock everything", a Google AdMob banner is shown at the bottom of the course list, the level list, the review list and Settings. Ads are not shown on questions, explanations, results or the challenge, on the purchase page or during the first launch.</p>
+<p>To show ads, Google may collect and use device identifiers, an approximate location estimated from your IP address, and records of ad views and taps. See <a href="https://policies.google.com/technologies/ads">how Google uses information in advertising</a>. We show ads only under terms that require Google to protect data at the same level as this policy. We do not give Google any information about your quiz activity, such as which course you play.</p>
+<p>The app does not ask for permission to track you (App Tracking Transparency), so the advertising identifier (IDFA) stays unavailable. Buying "Unlock everything" removes the ads.</p>
+
+<h2 id="en-iap">5. Purchases</h2>
+<p>"Unlock everything" is a one-time in-app purchase handled by Apple's App Store. We never see your payment information. There is no auto-renewal.</p>
+
+<h2>6. External links</h2>
+<p>Explanations link to the sources they cite. Only when you tap a link does your browser open that site, which is governed by its own policy.</p>
+
+<h2>7. Notifications</h2>
 <p>The app does not send notifications.</p>
 
-<h2>5. In-app purchase</h2>
-<p>"Unlock everything" (a one-time, non-consumable purchase) is processed by Apple's App Store. The developer never receives your payment details.</p>
+<h2>8. How to stop sending, and how long data is kept</h2>
+<p>Turn off "Send usage data" in Settings and nothing more is sent. Individual records already sent are deleted when the Google Analytics data retention period ends. Totals that do not identify anyone remain in reports. We cannot tell whose records they are, so we cannot find and delete them one by one. If you have a question about deletion, please contact us below.</p>
 
-<h2>6. Data requests</h2>
-<p>Because no personal data reaches the developer, there is nothing to disclose, correct, or delete. Deleting the app removes all on-device records.</p>
+<h2>9. Children</h2>
+<p>RingLore is a general app for wrestling fans and is not directed at children. Ad content is limited to ads suitable for all ages.</p>
 
-<h2>7. Contact</h2>
-<p>Questions about this policy: please open a <a href="https://github.com/TodaMasao/ringlore-legal/issues/new">GitHub Issue</a> (a GitHub account is required).</p>
+<h2>10. Changes</h2>
+<p>When this policy changes, we update this page and the date at the top.</p>
+
+<h2>11. Contact</h2>
+<p>Questions about this policy: please open a <a href="https://github.com/TodaMasao/ringlore-legal/issues/new">GitHub Issue</a> (a GitHub account is required). Anyone can read what is written there, so please do not include personal information.</p>
 
 <p class="muted">RingLore is an unofficial, fan-made app with no affiliation to any promotion or wrestler. Promotion, event, title, and wrestler names belong to their respective owners. No logos, photographs, or likenesses are used.</p>
 </section>
